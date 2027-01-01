@@ -1,0 +1,1 @@
+import{d as a,f as c,r,c as m,o as _,b as d}from"./index-BpXOPB8l.js";const i={class:""},f=a({__name:"CitySelect",setup(p){const e=c({}),n=o=>{console.log(o)};return(o,t)=>{const l=r("ti-city-select");return _(),m("div",i,[d(l,{modelValue:e.value,"onUpdate:modelValue":[t[0]||(t[0]=s=>e.value=s),n]},null,8,["modelValue"])])}}});export{f as default};
